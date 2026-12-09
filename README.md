@@ -1,8 +1,6 @@
 <div align="center">
 
-# Moses Njoroge Ng'ang'a
-
-**Systems Analyst and Full-Stack Developer, Nairobi, Kenya**
+<img src="assets/banner.svg" alt="Moses Njoroge Ng'ang'a, Systems Analyst and Full-Stack Developer in Nairobi, Kenya" width="100%">
 
 I build Laravel and React systems for real organisations: laboratory operations, school administration, tax compliance and film platforms. Data Analyst (Catalogue Team) at Parrot Analytics, and a solo developer on several projects of my own.
 
