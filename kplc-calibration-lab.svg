@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <clipPath id="win"><rect x="40" y="36" width="1120" height="603" rx="16"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0B2A4A" flood-opacity="0.22"/></filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="#DDE5EE"/>
+  <rect x="40" y="36" width="1120" height="603" rx="16" fill="#fff" filter="url(#sh)"/>
+
+  <g clip-path="url(#win)">
+    <rect x="40" y="36" width="1120" height="603" fill="#F4F6F9"/>
+
+    <!-- chrome -->
+    <rect x="40" y="36" width="1120" height="40" fill="#E6EBF1"/>
+    <circle cx="64" cy="56" r="6" fill="#E06C5F"/><circle cx="84" cy="56" r="6" fill="#E5B84B"/><circle cx="104" cy="56" r="6" fill="#5BBF7A"/>
+    <rect x="330" y="45" width="540" height="22" rx="11" fill="#fff"/>
+    <text x="600" y="60" text-anchor="middle" font-size="11.5" fill="#667085">lab.example/calibrations</text>
+
+    <!-- header -->
+    <rect x="40" y="76" width="1120" height="56" fill="#0B2A4A"/>
+    <rect x="70" y="92" width="26" height="24" rx="6" fill="#F28C28"/>
+    <path d="M76 108 l4 -9 l4 6 l5 -10" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="108" y="110" font-size="17" font-weight="700" fill="#fff">Calibration laboratory</text>
+    <rect x="856" y="90" width="120" height="30" rx="8" fill="none" stroke="#fff" stroke-opacity="0.5"/>
+    <text x="916" y="110" text-anchor="middle" font-size="12.5" font-weight="600" fill="#fff">Bulk upload</text>
+    <rect x="990" y="90" width="142" height="30" rx="8" fill="#F28C28"/>
+    <text x="1061" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">New calibration</text>
+
+    <!-- KPI cards -->
+    <rect x="70" y="150" width="246" height="76" rx="12" fill="#fff" stroke="#DDE3EA"/>
+    <text x="92" y="176" font-size="12" fill="#667085">In progress</text><text x="92" y="210" font-size="26" font-weight="700" fill="#0B2A4A">42</text>
+    <rect x="342" y="150" width="246" height="76" rx="12" fill="#fff" stroke="#DDE3EA"/>
+    <text x="364" y="176" font-size="12" fill="#667085">Awaiting payment</text><text x="364" y="210" font-size="26" font-weight="700" fill="#B45309">9</text>
+    <rect x="614" y="150" width="246" height="76" rx="12" fill="#fff" stroke="#DDE3EA"/>
+    <text x="636" y="176" font-size="12" fill="#667085">Pending approval</text><text x="636" y="210" font-size="26" font-weight="700" fill="#0B6BCB">6</text>
+    <rect x="886" y="150" width="246" height="76" rx="12" fill="#fff" stroke="#DDE3EA"/>
+    <text x="908" y="176" font-size="12" fill="#667085">Certificates issued this month</text><text x="908" y="210" font-size="26" font-weight="700" fill="#15803D">58</text>
+
+    <!-- workflow columns -->
+    <g>
+      <rect x="70" y="244" width="164" height="274" rx="12" fill="#E8EDF3"/>
+      <rect x="249" y="244" width="164" height="274" rx="12" fill="#E8EDF3"/>
+      <rect x="428" y="244" width="164" height="274" rx="12" fill="#E8EDF3"/>
+      <rect x="607" y="244" width="164" height="274" rx="12" fill="#E8EDF3"/>
+      <rect x="786" y="244" width="164" height="274" rx="12" fill="#E8EDF3"/>
+      <rect x="965" y="244" width="167" height="274" rx="12" fill="#E8EDF3"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#0B2A4A">
+      <text x="84" y="270">Request</text><text x="263" y="270">Quotation</text><text x="442" y="270">Payment</text><text x="621" y="270">Testing</text><text x="800" y="270">Certification</text><text x="979" y="270">Delivered</text>
+    </g>
+    <g font-size="11" font-weight="700" fill="#475467" text-anchor="middle">
+      <rect x="196" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="209" y="270">7</text>
+      <rect x="375" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="388" y="270">11</text>
+      <rect x="554" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="567" y="270">9</text>
+      <rect x="733" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="746" y="270">14</text>
+      <rect x="912" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="925" y="270">6</text>
+      <rect x="1094" y="256" width="26" height="20" rx="10" fill="#fff"/><text x="1107" y="270">19</text>
+    </g>
+
+    <!-- cards: row 1 -->
+    <g>
+      <rect x="82" y="288" width="140" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="94" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Energy meter</text><text x="94" y="330" font-size="11" fill="#667085">CAL-0142</text>
+      <rect x="94" y="342" width="62" height="18" rx="9" fill="#EEF2F6"/><text x="125" y="355" text-anchor="middle" font-size="10.5" fill="#475467">Batch 12</text>
+      <rect x="94" y="366" width="74" height="18" rx="9" fill="#FEF1D6"/><text x="131" y="379" text-anchor="middle" font-size="10.5" fill="#B45309">Public form</text>
+
+      <rect x="261" y="288" width="140" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="273" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Current transformer</text><text x="273" y="330" font-size="11" fill="#667085">CAL-0139</text>
+      <rect x="273" y="342" width="74" height="18" rx="9" fill="#EEF2F6"/><text x="310" y="355" text-anchor="middle" font-size="10.5" fill="#475467">Quote draft</text>
+
+      <rect x="440" y="288" width="140" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="452" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Voltage transformer</text><text x="452" y="330" font-size="11" fill="#667085">CAL-0131</text>
+      <rect x="452" y="342" width="100" height="18" rx="9" fill="#E4F4EA"/><text x="502" y="355" text-anchor="middle" font-size="10.5" fill="#15803D">M-Pesa link sent</text>
+
+      <rect x="619" y="288" width="140" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="631" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Multimeter</text><text x="631" y="330" font-size="11" fill="#667085">CAL-0124</text>
+      <rect x="631" y="342" width="84" height="18" rx="9" fill="#EEF2F6"/><text x="673" y="355" text-anchor="middle" font-size="10.5" fill="#475467">Technician A</text>
+
+      <rect x="798" y="288" width="140" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="810" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Insulation tester</text><text x="810" y="330" font-size="11" fill="#667085">CAL-0118</text>
+      <rect x="810" y="342" width="64" height="18" rx="9" fill="#E3EEFB"/><text x="842" y="355" text-anchor="middle" font-size="10.5" fill="#0B6BCB">Checked</text>
+
+      <rect x="977" y="288" width="143" height="106" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="989" y="312" font-size="12.5" font-weight="700" fill="#0B2A4A">Clamp meter</text><text x="989" y="330" font-size="11" fill="#667085">CAL-0102</text>
+      <rect x="989" y="342" width="94" height="18" rx="9" fill="#E4F4EA"/><text x="1036" y="355" text-anchor="middle" font-size="10.5" fill="#15803D">Certificate sent</text>
+    </g>
+
+    <!-- cards: row 2 (shorter) -->
+    <g>
+      <rect x="82" y="406" width="140" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="94" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Test bench</text><text x="94" y="448" font-size="11" fill="#667085">CAL-0140</text>
+      <rect x="94" y="460" width="56" height="18" rx="9" fill="#EEF2F6"/><text x="122" y="473" text-anchor="middle" font-size="10.5" fill="#475467">On-site</text>
+
+      <rect x="261" y="406" width="140" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="273" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Energy meter</text><text x="273" y="448" font-size="11" fill="#667085">CAL-0137</text>
+      <rect x="273" y="460" width="84" height="18" rx="9" fill="#EEF2F6"/><text x="315" y="473" text-anchor="middle" font-size="10.5" fill="#475467">Awaiting accept</text>
+
+      <rect x="440" y="406" width="140" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="452" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Calibrator</text><text x="452" y="448" font-size="11" fill="#667085">CAL-0129</text>
+      <rect x="452" y="460" width="72" height="18" rx="9" fill="#FEF1D6"/><text x="488" y="473" text-anchor="middle" font-size="10.5" fill="#B45309">Unpaid</text>
+
+      <rect x="619" y="406" width="140" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="631" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Energy meter</text><text x="631" y="448" font-size="11" fill="#667085">CAL-0121</text>
+      <rect x="631" y="460" width="78" height="18" rx="9" fill="#EEF2F6"/><text x="670" y="473" text-anchor="middle" font-size="10.5" fill="#475467">Technician B</text>
+
+      <rect x="798" y="406" width="140" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="810" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Current transformer</text><text x="810" y="448" font-size="11" fill="#667085">CAL-0115</text>
+      <rect x="810" y="460" width="64" height="18" rx="9" fill="#EEF2F6"/><text x="842" y="473" text-anchor="middle" font-size="10.5" fill="#475467">To check</text>
+
+      <rect x="977" y="406" width="143" height="100" rx="10" fill="#fff" stroke="#DDE3EA"/>
+      <text x="989" y="430" font-size="12.5" font-weight="700" fill="#0B2A4A">Multimeter</text><text x="989" y="448" font-size="11" fill="#667085">CAL-0098</text>
+      <rect x="989" y="460" width="92" height="18" rx="9" fill="#E4F4EA"/><text x="1035" y="473" text-anchor="middle" font-size="10.5" fill="#15803D">Collection note</text>
+    </g>
+
+    <!-- certificate approval strip -->
+    <rect x="70" y="534" width="1062" height="80" rx="12" fill="#fff" stroke="#DDE3EA"/>
+    <text x="92" y="560" font-size="13" font-weight="700" fill="#0B2A4A">Certificate approval</text>
+    <text x="92" y="580" font-size="11.5" fill="#667085">Supervisor, lab manager and admin roles</text>
+    <g font-size="12" font-weight="600" text-anchor="middle">
+      <rect x="420" y="552" width="150" height="36" rx="18" fill="#E3EEFB"/><text x="495" y="575" fill="#0B6BCB">1  Checked</text>
+      <path d="M580 570 h26 l-6 -5 m6 5 l-6 5" fill="none" stroke="#98A2B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="620" y="552" width="150" height="36" rx="18" fill="#FEF1D6"/><text x="695" y="575" fill="#B45309">2  Approved</text>
+      <path d="M780 570 h26 l-6 -5 m6 5 l-6 5" fill="none" stroke="#98A2B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="820" y="552" width="190" height="36" rx="18" fill="#E4F4EA"/><text x="915" y="575" fill="#15803D">3  Sent to customer</text>
+    </g>
+
+    <text x="1132" y="630" text-anchor="end" font-size="10" fill="#8A94A6">Illustrative preview, sample data</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MmY0NGVhYy05NDYxLTRjM2EtYWFjOC0xY2I2MmNkNzc5ZmUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIUnEE8Gb86OXFKNNwGIiRQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowZmMyODc4ZC00MjZlLTQ1YjQtODI2OC04ZjY2MTNiOTk3MzdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+3eRaleAfd11Y39OSVOS7QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8wtZmpbCexr/uGLQqrpA4bmwbtitneJwsDjpM5e3+FOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAzmvF52WXe62Tc+g8yIeQYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINI38IPnJ7ZyR1KheAvyggPLa+6rO1QE2O05wNdaGGkkZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSsxZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQyZjQ0ZWFjLTk0NjEtNGMzYS1hYWM4LTFjYjYyY2Q3NzlmZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjM0ZThiNzNkLTUzYTktNDE5NC04ZTdhLTlmNmU1MzBkYjZmMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDzC1malsJ7Gv+4YtCqukDhubBu2K2d4nCwOOkzl7f4U6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg92a8cn7Dfa8U/BMMdy8kok/QlWN1xvzy0b+riUIdxRiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggiZ5TeFhcZGSphtDrzjm5RDgocbKS0Zx2DSaRcTKpZm50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGYjQESS1TAN9LLYmHyJaf++/ejQMFS8fFMRenHjNoi50Q54yWjAbP0eoP9ZPQY8EzlHO9Xz89lVfRsf7/knKGI=</c2pa:manifest></metadata></svg>

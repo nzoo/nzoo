@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <clipPath id="win"><rect x="40" y="36" width="1120" height="603" rx="16"/></clipPath>
+    <clipPath id="bar"><rect width="458" height="18" rx="5"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#07130F" flood-opacity="0.25"/></filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="#DDE7E1"/>
+  <rect x="40" y="36" width="1120" height="603" rx="16" fill="#fff" filter="url(#sh)"/>
+
+  <g clip-path="url(#win)">
+    <rect x="40" y="36" width="1120" height="603" fill="#F6F8F5"/>
+
+    <!-- browser chrome -->
+    <rect x="40" y="36" width="1120" height="40" fill="#EAF0EC"/>
+    <circle cx="64" cy="56" r="6" fill="#E06C5F"/><circle cx="84" cy="56" r="6" fill="#E5B84B"/><circle cx="104" cy="56" r="6" fill="#5BBF7A"/>
+    <rect x="330" y="45" width="540" height="22" rx="11" fill="#fff"/>
+    <text x="600" y="60" text-anchor="middle" font-size="11.5" fill="#6B7B73">school-system.test/admin</text>
+
+    <!-- sidebar -->
+    <rect x="40" y="76" width="210" height="563" fill="#07130F"/>
+    <rect x="62" y="100" width="6" height="11" rx="2" fill="#E5A42B"/>
+    <rect x="70" y="95" width="6" height="16" rx="2" fill="#2E86BE"/>
+    <rect x="78" y="90" width="6" height="21" rx="2" fill="#1F9D62"/>
+    <text x="96" y="110" font-size="16" font-weight="700" fill="#fff">School system</text>
+
+    <rect x="52" y="152" width="186" height="34" rx="8" fill="#fff" fill-opacity="0.1"/>
+    <rect x="52" y="158" width="3" height="22" rx="1.5" fill="#1F9D62"/>
+    <rect x="66" y="163" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.9"/>
+    <text x="88" y="174" font-size="13.5" font-weight="600" fill="#fff">Dashboard</text>
+
+    <rect x="66" y="205" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.45"/>
+    <text x="88" y="216" font-size="13.5" fill="#fff" fill-opacity="0.75">Learners</text>
+    <rect x="66" y="245" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.45"/>
+    <text x="88" y="256" font-size="13.5" fill="#fff" fill-opacity="0.75">Assessments</text>
+    <rect x="66" y="285" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.45"/>
+    <text x="88" y="296" font-size="13.5" fill="#fff" fill-opacity="0.75">Fee invoices</text>
+    <rect x="66" y="325" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.45"/>
+    <text x="88" y="336" font-size="13.5" fill="#fff" fill-opacity="0.75">Payments</text>
+    <rect x="66" y="365" width="12" height="12" rx="3" fill="#fff" fill-opacity="0.45"/>
+    <text x="88" y="376" font-size="13.5" fill="#fff" fill-opacity="0.75">Reports</text>
+
+    <circle cx="74" cy="606" r="14" fill="#fff"/>
+    <text x="74" y="611" text-anchor="middle" font-size="13" font-weight="700" fill="#07130F">H</text>
+    <text x="96" y="611" font-size="12.5" fill="#fff" fill-opacity="0.85">Head teacher</text>
+
+    <!-- header -->
+    <text x="278" y="110" font-size="12" fill="#6B7B73">Term 3, 2026</text>
+    <text x="278" y="138" font-size="24" font-weight="700" fill="#10241E">Good morning</text>
+
+    <!-- fees panel -->
+    <rect x="278" y="160" width="560" height="172" rx="12" fill="#fff" stroke="#D9E1DC"/>
+    <text x="298" y="188" font-size="12" fill="#6B7B73">Fees collected this term</text>
+    <text x="298" y="226" font-size="32" font-weight="700" fill="#10241E">KES 4,820,000</text>
+    <text x="298" y="248" font-size="12" fill="#6B7B73">of KES 6,300,000 expected</text>
+    <rect x="298" y="262" width="520" height="10" rx="5" fill="#EAF0EC"/>
+    <rect x="298" y="262" width="398" height="10" rx="5" fill="#1F9D62"/>
+    <text x="298" y="294" font-size="12" font-weight="600" fill="#10241E">77% collected</text>
+    <text x="298" y="318" font-size="11.5" fill="#6B7B73">Outstanding KES 1,480,000   ·   37 overdue invoices   ·   KES 186,500 received today</text>
+
+    <!-- attendance panel -->
+    <rect x="858" y="160" width="274" height="172" rx="12" fill="#fff" stroke="#D9E1DC"/>
+    <text x="878" y="188" font-size="12" fill="#6B7B73">Attendance today</text>
+    <circle cx="995" cy="246" r="44" fill="none" stroke="#E4EAE6" stroke-width="13"/>
+    <circle cx="995" cy="246" r="44" fill="none" stroke="#1F9D62" stroke-width="13" stroke-linecap="round" stroke-dasharray="259.9 276.5" transform="rotate(-90 995 246)"/>
+    <text x="995" y="253" text-anchor="middle" font-size="22" font-weight="700" fill="#10241E">94%</text>
+    <text x="995" y="316" text-anchor="middle" font-size="11.5" fill="#6B7B73">603 of 642 learners present</text>
+
+    <!-- CBC panel -->
+    <rect x="278" y="352" width="560" height="262" rx="12" fill="#fff" stroke="#D9E1DC"/>
+    <text x="298" y="380" font-size="14" font-weight="700" fill="#10241E">Where learners stand against CBC expectations</text>
+
+    <text x="298" y="413" font-size="12" fill="#10241E">Grade 4</text>
+    <svg x="360" y="400" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="14%" height="18" fill="#1F9D62"/><rect x="14%" width="46%" height="18" fill="#2E86BE"/><rect x="60%" width="29%" height="18" fill="#E5A42B"/><rect x="89%" width="11%" height="18" fill="#D9503A"/></g></svg>
+    <text x="298" y="443" font-size="12" fill="#10241E">Grade 5</text>
+    <svg x="360" y="430" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="18%" height="18" fill="#1F9D62"/><rect x="18%" width="44%" height="18" fill="#2E86BE"/><rect x="62%" width="27%" height="18" fill="#E5A42B"/><rect x="89%" width="11%" height="18" fill="#D9503A"/></g></svg>
+    <text x="298" y="473" font-size="12" fill="#10241E">Grade 6</text>
+    <svg x="360" y="460" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="21%" height="18" fill="#1F9D62"/><rect x="21%" width="49%" height="18" fill="#2E86BE"/><rect x="70%" width="23%" height="18" fill="#E5A42B"/><rect x="93%" width="7%" height="18" fill="#D9503A"/></g></svg>
+    <text x="298" y="503" font-size="12" fill="#10241E">Grade 7</text>
+    <svg x="360" y="490" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="12%" height="18" fill="#1F9D62"/><rect x="12%" width="41%" height="18" fill="#2E86BE"/><rect x="53%" width="33%" height="18" fill="#E5A42B"/><rect x="86%" width="14%" height="18" fill="#D9503A"/></g></svg>
+    <text x="298" y="533" font-size="12" fill="#10241E">Grade 8</text>
+    <svg x="360" y="520" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="16%" height="18" fill="#1F9D62"/><rect x="16%" width="45%" height="18" fill="#2E86BE"/><rect x="61%" width="28%" height="18" fill="#E5A42B"/><rect x="89%" width="11%" height="18" fill="#D9503A"/></g></svg>
+    <text x="298" y="563" font-size="12" fill="#10241E">Grade 9</text>
+    <svg x="360" y="550" width="458" height="18"><g clip-path="url(#bar)"><rect x="0%" width="19%" height="18" fill="#1F9D62"/><rect x="19%" width="47%" height="18" fill="#2E86BE"/><rect x="66%" width="26%" height="18" fill="#E5A42B"/><rect x="92%" width="8%" height="18" fill="#D9503A"/></g></svg>
+
+    <rect x="298" y="587" width="10" height="10" rx="2" fill="#1F9D62"/><text x="314" y="596" font-size="11" fill="#6B7B73">Exceeds</text>
+    <rect x="384" y="587" width="10" height="10" rx="2" fill="#2E86BE"/><text x="400" y="596" font-size="11" fill="#6B7B73">Meets</text>
+    <rect x="456" y="587" width="10" height="10" rx="2" fill="#E5A42B"/><text x="472" y="596" font-size="11" fill="#6B7B73">Approaches</text>
+    <rect x="558" y="587" width="10" height="10" rx="2" fill="#D9503A"/><text x="574" y="596" font-size="11" fill="#6B7B73">Below expectation</text>
+
+    <!-- payments panel -->
+    <rect x="858" y="352" width="274" height="262" rx="12" fill="#fff" stroke="#D9E1DC"/>
+    <text x="878" y="380" font-size="14" font-weight="700" fill="#10241E">Recent payments</text>
+
+    <text x="878" y="414" font-size="12.5" font-weight="600" fill="#10241E">W. Mwangi</text><text x="878" y="429" font-size="10.5" fill="#6B7B73">M-Pesa, 9:12 am</text><text x="1112" y="414" text-anchor="end" font-size="12.5" font-weight="600" fill="#10241E">KES 24,500</text>
+    <text x="878" y="452" font-size="12.5" font-weight="600" fill="#10241E">B. Otieno</text><text x="878" y="467" font-size="10.5" fill="#6B7B73">Bank, 8:47 am</text><text x="1112" y="452" text-anchor="end" font-size="12.5" font-weight="600" fill="#10241E">KES 38,000</text>
+    <text x="878" y="490" font-size="12.5" font-weight="600" fill="#10241E">A. Hassan</text><text x="878" y="505" font-size="10.5" fill="#6B7B73">M-Pesa, yesterday</text><text x="1112" y="490" text-anchor="end" font-size="12.5" font-weight="600" fill="#10241E">KES 12,000</text>
+    <text x="878" y="528" font-size="12.5" font-weight="600" fill="#10241E">K. Kiprono</text><text x="878" y="543" font-size="10.5" fill="#6B7B73">Cash, yesterday</text><text x="1112" y="528" text-anchor="end" font-size="12.5" font-weight="600" fill="#10241E">KES 15,000</text>
+    <text x="878" y="566" font-size="12.5" font-weight="600" fill="#10241E">F. Njeri</text><text x="878" y="581" font-size="10.5" fill="#6B7B73">M-Pesa, yesterday</text><text x="1112" y="566" text-anchor="end" font-size="12.5" font-weight="600" fill="#10241E">KES 30,500</text>
+
+    <text x="1132" y="630" text-anchor="end" font-size="10" fill="#8A9A92">Illustrative preview, sample data</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNzU2OWM3NS1jYzI0LTQ2YjAtYTQ4Zi1mZmY3N2ZmMmFmZjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHoylV3yi7pwScoZL/Bu4eEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMTkzNmM2Yi1mZTg5LTQ3MDAtYmQ4MC1jZWY4MmUzZGQzYTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorX+7u4ADWoY3aQH/12yrxwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqm5BcMhqSfiqfa76LxwnCekJm+/3oQ/WzOaBxb+MntukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaONqETD5lVZFkHijtWv4RuwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMayzw5zGdWaVCRWN9sNYtmFluS5N3MWoALd3ZZglYCiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSUMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI3NTY5Yzc1LWNjMjQtNDZiMC1hNDhmLWZmZjc3ZmYyYWZmOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY4NjlkNzhlLTMzYzItNGY1My1hYTQyLWQ1Y2RjOGNiOGRiY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCqbkFwyGpJ+Kp9rvovHCcJ6Qmb7/ehD9bM5oHFv4ye26JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsUVSvMT27trATKMTNHEkezUXrr71gjp5TONYLd9Z6emiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggKUdLtJMTrj8aY7TbJzjBg8sLg0gOMjsSXFydnk2iYt10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAUUo6qX+g3kiLdtwDO9HG3b3KqVSrYRX3Ql3dsgGiq75R4UCoxfomzxK4533JaCAscWTdzaIuSnZ5VSOE/u5iA=</c2pa:manifest></metadata></svg>
