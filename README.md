@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Moses Njoroge Ng'ang'a, Systems Analyst and Full-Stack Developer in Nairobi, Kenya" width="100%">
 
-I build Laravel and React systems for real organisations: laboratory operations, school administration, tax compliance and film platforms. Data Analyst (Catalogue Team) at Parrot Analytics, and a solo developer on several projects of my own.
+I build Laravel and React systems for real organisations: laboratory operations, school administration, tax compliance and film platforms. Data Analyst (Catalogue Team) at Parrot Analytics, and a solo developer on several projects.
 
 <p>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
@@ -29,7 +29,7 @@ Preview images use sample data only.
 
 <br>
 
-### 1. Meter laboratory management system (Kenya Power)
+### 1. Meter laboratory management system (Kenya Power & Lighting Company)
 
 <p>
   <img alt="Repository: public" src="https://img.shields.io/badge/repo-public-2ea44f?style=flat-square">
@@ -40,7 +40,7 @@ Preview images use sample data only.
 
 <img src="assets/kplc-calibration-lab.svg" alt="Calibration workflow board from request to delivery, with a certificate approval chain" width="100%">
 
-An end-to-end system for a meter and equipment calibration laboratory, from a customer's request through quotation, payment, testing and certification to delivery. This is my public code sample.
+An end-to-end system for a meter and equipment calibration laboratory at KPLC, from a customer's request through quotation, payment, testing and certification to delivery. This is my public code sample.
 
 - **Workflow:** requests, quotations, payments, technician assignment, test results and certificates, with batch handling and bulk upload
 - **Certificates:** a check, approve and send-to-customer chain with role-based permissions
